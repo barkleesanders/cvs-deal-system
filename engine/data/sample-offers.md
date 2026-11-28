@@ -1,0 +1,10 @@
+# SAMPLE offer pull (format example — replace with your own clipped-offer list)
+
+### Compact offer list (value | scope | expiry | type | state)
+$2.00 OFF | $2.00 OFF Thayers® Skincare ANY ONE (1) Thayers® Skincare product (excludes trial and travel sizes) | Exp 12/12/2026MFR | MFR | Send to card (unclipped)
+Expiring soon | Colgate Toothpaste SAVE $5.00 Colgate Toothpaste On any TWO (2) Colgate Optic White Pro Series, Advanced, Purple, Charcoal or Sensitivity Relief, Colgate Sensitive, Max Fresh Fruit Fusion (4.5oz), Gum Protect, Plaque Cleanse or Sensitivity Mineral Shield Toothpastes | Exp 11/28/2026MFR | MFR | Send to card (unclipped)
+Save $3.00 | Save $3.00 Tide Laundry Detergent ONE Tide Laundry Detergent 73-84 oz (excludes Tide EVO, Tide Rinse, Tide purclean, Tide Powder, Tide PODS, Tide Simply Laundry Detergent, Tide Detergent 10 oz and trial/travel size). | Exp 12/26/2026MFR | MFR | Send to card (unclipped)
+Save $1.00 | Save $1.00 Tide Laundry Detergent ONE Tide Laundry Detergent 27-29 oz (excludes Tide EVO, Tide Rinse, Tide PODS, Tide purclean, Tide Simply Laundry Detergent, Tide Detergent 10 oz and trial/travel size). | Exp 12/12/2026MFR | MFR | Send to card (unclipped)
+Save $3.00 | Save $3.00 Tide Evo Detergent ONE Tide EVO Laundry Detergent 22 ct (excludes trial and travel size). | Exp 12/26/2026MFR | MFR | Send to card (unclipped)
+Save $5.00 | Save $5.00 Gain Fireworks Fabric Enhancer ONE Gain In-Wash Scent Beads 10.7-12.2 oz (excludes Gain Plus Liquid Laundry, Gain Rinse, Gain Flings, Gain Powder, Gain Liquid Fabric Softeners, Gain Sheets and trial/travel size). | Exp 12/26/2026MFR | MFR | Send to card (unclipped)
+Save $2.00 | Save $2.00 Gain Fabric Enhancer ONE Gain Sheets 240 ct (excludes Gain Rinse, Gain Flings, Gain Liquid/Powder Laundry Detergent and trial/travel size). | Exp 12/12/2026MFR | MFR | Send to card (unclipped)
