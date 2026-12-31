@@ -10,8 +10,14 @@ from dataclasses import dataclass, field
 
 SIZE_RE = re.compile(r"(\d+(?:\.\d+)?)\s*[-–]\s*(\d+(?:\.\d+)?)\s*(oz|ct|lb|ml)\b", re.I)
 SINGLE_SIZE_RE = re.compile(r"(\d+(?:\.\d+)?)\s*(oz|ct)\b", re.I)
-QTY_RE = re.compile(r"\b(ONE|TWO|THREE|FOUR|FIVE|SEVEN|TEN)\s*\((\d+)\)", re.I)
-WORD_QTY = {"ONE": 1, "TWO": 2, "THREE": 3, "FOUR": 4, "FIVE": 5, "SEVEN": 7, "TEN": 10}
+WORD_QTY = {"ONE": 1, "TWO": 2, "THREE": 3, "FOUR": 4, "FIVE": 5, "SIX": 6,
+            "SEVEN": 7, "EIGHT": 8, "NINE": 9, "TEN": 10, "ELEVEN": 11, "TWELVE": 12}
+# A required quantity is a written number ONE..TWELVE followed by the same
+# count in brackets ("any SIX (6) Dove bars"). The count is read from the
+# brackets. A bare number or a package size ("73-84 oz", "240 ct") never
+# matches, because it has no written number and no "(N)" right after one.
+QTY_RE = re.compile(r"\b(" + "|".join(sorted(WORD_QTY, key=len, reverse=True)) +
+                    r")\s*\(\s*(\d{1,2})\s*\)", re.I)
 STOP = {"save", "off", "on", "any", "one", "two", "the", "or", "and", "excludes", "exp", "mfr"}
 
 @dataclass
