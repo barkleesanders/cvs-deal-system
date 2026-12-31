@@ -29,8 +29,14 @@ def _run_sequence(offers, ordered_deals, start_eb_cents):
             o, amb = match_item([x for x in offers if id(x) not in used], it)
             if o:
                 used.add(id(o))
-                digital_total += o.value_cents
-                applied.append(f"${o.value_cents/100:.2f} digital: {o.scope[:60]}")
+                # No overage: a coupon can take off at most the price of the
+                # line it matched, so excess never spills onto other items.
+                line_cents = it["price_cents"] * it.get("qty", 1)
+                off = min(o.value_cents, line_cents)
+                digital_total += off
+                note = (f" (${o.value_cents/100:.2f} coupon, capped at the item's price)"
+                        if off < o.value_cents else "")
+                applied.append(f"${off/100:.2f} digital: {o.scope[:60]}{note}")
         b = Basket(items=items, cvs_item_coupons_cents=digital_total,
                    extrabucks_used_cents=eb, extrabucks_earned_cents=d["eb_earn_cents"])
         r = evaluate(b)
